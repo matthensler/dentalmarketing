@@ -1,0 +1,1 @@
+window.CALC={o:{a:['usd',function({spend,inq,book,val}){return spend/(inq*book/100)}],b:['usd',function({spend,inq,book,val}){return spend/inq}],c:['num',function({spend,inq,book,val}){return inq*book/100}],d:['usd',function({spend,inq,book,val}){return inq*book/100*val}]},share:"{a} per new patient, {c} a month"};
